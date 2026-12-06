@@ -1,0 +1,1403 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NG CHEATS Official Store</title>
+    <meta
+      name="description"
+      content="NG CHEATS storefront featuring subscription plans, real-time ticket support, and owner dashboard."
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      href="https://cdn.discordapp.com/icons/1572574078626168932/a271f6fa42c3e4ba911f494a2aa41ed6.png?size=1024"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+        background-color: #07090f;
+        color: #f1f5f9;
+      }
+      .font-display {
+        font-family: 'Outfit', system-ui, sans-serif;
+      }
+      .font-mono-tabular {
+        font-family: 'Space Mono', monospace;
+        font-variant-numeric: tabular-nums;
+      }
+    </style>
+  </head>
+  <body class="min-h-screen bg-[#07090f] text-slate-100 antialiased">
+    <!-- Top Navbar -->
+    <header class="sticky top-0 z-40 border-b border-slate-800/80 bg-[#07090f]/95 backdrop-blur-md">
+      <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-6 py-4">
+        <button type="button" id="nav-brand-btn" class="flex items-center gap-3 text-left">
+          <img
+            src="https://cdn.discordapp.com/icons/1572574078626168932/a271f6fa42c3e4ba911f494a2aa41ed6.png?size=1024"
+            alt="NG CHEATS Logo"
+            class="h-9 w-9 rounded-lg object-cover ring-1 ring-slate-700"
+          />
+          <div>
+            <span class="block font-display text-lg font-bold tracking-tight text-white">
+              NG CHEATS
+            </span>
+            <span class="block text-[11px] font-medium uppercase tracking-wider text-slate-400">
+              Official Store · SHOURYA
+            </span>
+          </div>
+        </button>
+
+        <nav class="flex flex-wrap items-center gap-2 sm:gap-3" aria-label="Primary Navigation">
+          <button
+            type="button"
+            id="nav-store-btn"
+            class="rounded-lg px-3 py-2 text-sm font-medium text-white bg-slate-800/70 transition-colors"
+          >
+            Store
+          </button>
+          <button
+            type="button"
+            id="nav-tickets-btn"
+            class="rounded-lg px-3 py-2 text-sm font-medium text-slate-300 hover:text-white transition-colors whitespace-nowrap"
+          >
+            My Tickets
+          </button>
+          <a
+            href="https://discord.com/invite/WWqTnSqYhc"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hidden sm:inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-slate-300 hover:text-white transition-colors whitespace-nowrap"
+          >
+            Discord
+          </a>
+          <button
+            type="button"
+            id="nav-owner-btn"
+            class="rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 text-sm font-medium text-slate-200 hover:border-blue-500/60 hover:text-white transition-colors whitespace-nowrap"
+          >
+            Owner Login
+          </button>
+          <button
+            type="button"
+            id="nav-open-ticket-btn"
+            class="rounded-xl bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-500 transition-colors whitespace-nowrap"
+          >
+            Open Ticket
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Store View -->
+    <main id="store-view" class="mx-auto max-w-6xl px-6 pb-20 pt-14">
+      <section class="border-b border-slate-800/80 pb-14 text-center">
+        <p class="text-xs font-semibold uppercase tracking-widest text-blue-400">
+          Official Store · Owner SHOURYA
+        </p>
+        <h1 class="mx-auto mt-3 max-w-2xl font-display text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
+          NG CHEATS Official Store
+        </h1>
+        <p class="mx-auto mt-4 max-w-xl text-base text-slate-400 leading-relaxed">
+          Select how many days you want, scan UPI QR, create a buy ticket sent straight to Discord Webhook, and chat with SHOURYA.
+        </p>
+        <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
+          <button
+            type="button"
+            id="hero-open-ticket-btn"
+            class="rounded-xl bg-blue-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-blue-500 whitespace-nowrap"
+          >
+            Open a Ticket to Buy
+          </button>
+          <a
+            href="https://discord.com/invite/WWqTnSqYhc"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 rounded-xl border border-slate-800 bg-slate-900 px-6 py-3 text-sm font-semibold text-slate-200 transition-colors hover:border-slate-600 hover:text-white whitespace-nowrap"
+          >
+            Join Discord Server
+          </a>
+          <button
+            type="button"
+            id="hero-copy-invite-btn"
+            class="inline-flex items-center gap-2 rounded-xl border border-slate-800 bg-slate-950 px-4 py-3 text-xs font-medium text-slate-300 transition-colors hover:border-slate-600 hover:text-white whitespace-nowrap"
+          >
+            Copy Invite (WWqTnSqYhc)
+          </button>
+        </div>
+      </section>
+
+      <!-- Products Section -->
+      <section id="products-section" class="py-14">
+        <div class="mb-8 flex flex-wrap items-baseline justify-between gap-2">
+          <h2 class="font-display text-2xl font-bold text-white">Subscription Modules</h2>
+          <p class="text-sm text-slate-400">GPAY · PHONEPAY · PAYTM accepted</p>
+        </div>
+        <div id="products-grid" class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3"></div>
+      </section>
+
+      <!-- My Tickets Section -->
+      <section id="my-tickets-section" class="border-t border-slate-800/80 pt-14">
+        <div class="mb-6 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h2 class="font-display text-2xl font-bold text-white">My Support Tickets</h2>
+            <p class="mt-1 text-sm text-slate-400">
+              Tickets notify Discord Webhook (when configured by Owner) and keep chat messages here.
+            </p>
+          </div>
+          <button
+            type="button"
+            id="tickets-new-btn"
+            class="rounded-xl bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-blue-500 whitespace-nowrap"
+          >
+            New Ticket
+          </button>
+        </div>
+        <div id="my-tickets-container"></div>
+      </section>
+    </main>
+
+    <!-- Owner Dashboard View -->
+    <section id="owner-view" class="hidden mx-auto max-w-5xl px-6 pb-20 pt-10"></section>
+
+    <footer class="border-t border-slate-800/80 py-8 text-center text-xs text-slate-500">
+      NG CHEATS Official Store · Owner: SHOURYA ·
+      <a
+        href="https://discord.com/invite/WWqTnSqYhc"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="text-slate-400 underline-offset-4 hover:text-white hover:underline"
+      >
+        Discord Support
+      </a>
+    </footer>
+
+    <!-- Product Details & QR Modal -->
+    <div
+      id="product-modal"
+      class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4 backdrop-blur-sm"
+      role="dialog"
+      aria-modal="true"
+    >
+      <div class="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-slate-800 bg-[#0d121f] p-6 sm:p-8 shadow-2xl">
+        <button
+          type="button"
+          id="product-modal-close"
+          aria-label="Close product details"
+          class="absolute right-5 top-5 rounded-lg p-2 text-slate-400 hover:bg-slate-800 hover:text-white"
+        >
+          ✕
+        </button>
+        <div class="mb-5 border-b border-slate-800 pb-4 pr-10">
+          <p id="pm-tagline" class="text-xs font-medium uppercase tracking-wider text-blue-400"></p>
+          <h2 id="pm-title" class="mt-1 font-display text-2xl font-bold text-white"></h2>
+          <p id="pm-desc" class="mt-2 text-sm text-slate-300 leading-relaxed"></p>
+        </div>
+        <div class="mb-6">
+          <h3 class="mb-3 text-xs font-semibold uppercase tracking-wider text-slate-400">Highlights</h3>
+          <div id="pm-highlights" class="grid grid-cols-1 gap-2 rounded-xl border border-slate-800 bg-slate-950/60 p-4 sm:grid-cols-2"></div>
+        </div>
+        <div class="mb-6">
+          <div class="mb-3 flex items-center justify-between gap-2">
+            <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-400">
+              Select Duration (How Many Days)
+            </h3>
+            <span id="pm-selected-label" class="text-xs font-semibold text-blue-400"></span>
+          </div>
+          <div id="pm-plans" class="grid grid-cols-1 gap-2.5 sm:grid-cols-2"></div>
+        </div>
+        <div class="mb-6 flex flex-col items-center gap-4 rounded-xl border border-blue-500/20 bg-slate-950/80 p-4 sm:flex-row">
+          <div class="shrink-0 overflow-hidden rounded-xl border border-slate-800 bg-[#121417] p-2">
+            <img
+              id="pm-qr-img"
+              src="https://ais-pre-r23shmqbyimizbkvuopk5h-128295011862.asia-east1.run.app/assets/aistudio/WhatsApp_Image_2026-12-04_at_21.40.54_6849985a.jpeg"
+              alt="UPI Payment QR Code"
+              class="h-36 w-36 rounded-lg object-contain"
+            />
+          </div>
+          <div class="flex-1 text-center sm:text-left">
+            <p id="pm-qr-heading" class="text-xs font-semibold uppercase tracking-wider text-blue-400">
+              Scan & Pay (UPI QR)
+            </p>
+            <p class="mt-1 text-sm font-semibold text-white">GPAY · PHONEPAY · PAYTM</p>
+            <p id="pm-qr-help" class="mt-1 text-xs text-slate-400 leading-relaxed"></p>
+          </div>
+        </div>
+        <div class="flex flex-col gap-3 sm:flex-row">
+          <button
+            type="button"
+            id="pm-buy-btn"
+            class="flex flex-1 items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-500 whitespace-nowrap"
+          >
+            Create Ticket to Buy
+          </button>
+          <a
+            href="https://discord.com/invite/WWqTnSqYhc"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex flex-1 items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-900 px-5 py-3 text-sm font-semibold text-slate-200 hover:border-slate-500 hover:text-white whitespace-nowrap"
+          >
+            Join Discord (WWqTnSqYhc)
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Create Ticket Modal -->
+    <div
+      id="ticket-modal"
+      class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4 backdrop-blur-sm"
+      role="dialog"
+      aria-modal="true"
+    >
+      <div class="relative max-h-[90vh] w-full max-w-lg overflow-y-auto rounded-2xl border border-slate-800 bg-[#0d121f] p-6 sm:p-8 shadow-2xl">
+        <button
+          type="button"
+          id="ticket-modal-close"
+          aria-label="Close ticket modal"
+          class="absolute right-5 top-5 rounded-lg p-2 text-slate-400 hover:bg-slate-800 hover:text-white"
+        >
+          ✕
+        </button>
+        <h2 class="font-display text-xl font-bold text-white pr-8">Open Buy or Support Ticket</h2>
+        <p class="mt-1 text-sm text-slate-400">
+          Choose your panel, days, and payment method to create a ticket with SHOURYA.
+        </p>
+
+        <form id="ticket-form" class="mt-6 space-y-4">
+          <div>
+            <label for="ticket-user" class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-400">
+              Your Discord Username or Name
+            </label>
+            <input
+              id="ticket-user"
+              type="text"
+              required
+              maxlength="60"
+              placeholder="e.g. rohit_op"
+              class="w-full rounded-xl border border-slate-800 bg-slate-950 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:border-blue-500 focus:outline-none"
+            />
+          </div>
+
+          <div>
+            <label for="ticket-product" class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-400">
+              Select Panel / Product
+            </label>
+            <select
+              id="ticket-product"
+              class="w-full rounded-xl border border-slate-800 bg-slate-950 px-3.5 py-2.5 text-sm text-white focus:border-blue-500 focus:outline-none"
+            ></select>
+          </div>
+
+          <div>
+            <div class="mb-1.5 flex items-center justify-between gap-2">
+              <span class="block text-xs font-semibold uppercase tracking-wider text-slate-400">
+                Select Duration (How Many Days)
+              </span>
+              <span id="ticket-selected-plan-label" class="text-xs font-semibold text-blue-400"></span>
+            </div>
+            <div id="ticket-plan-grid" class="grid grid-cols-2 gap-2"></div>
+          </div>
+
+          <div>
+            <label for="ticket-payment" class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-400">
+              Payment Method
+            </label>
+            <select
+              id="ticket-payment"
+              class="w-full rounded-xl border border-slate-800 bg-slate-950 px-3.5 py-2.5 text-sm text-white focus:border-blue-500 focus:outline-none"
+            >
+              <option value="GPAY">GPAY</option>
+              <option value="PHONEPAY">PHONEPAY</option>
+              <option value="PAYTM">PAYTM</option>
+              <option value="Support Query">Support Query (No Payment)</option>
+            </select>
+          </div>
+
+          <div id="ticket-qr-box" class="flex items-center gap-4 rounded-xl border border-blue-500/20 bg-slate-950/80 p-3.5">
+            <div class="shrink-0 overflow-hidden rounded-lg border border-slate-800 bg-[#121417] p-1.5">
+              <img
+                src="https://ais-pre-r23shmqbyimizbkvuopk5h-128295011862.asia-east1.run.app/assets/aistudio/WhatsApp_Image_2026-12-04_at_21.40.54_6849985a.jpeg"
+                alt="UPI Payment QR Code"
+                class="h-28 w-28 rounded object-contain"
+              />
+            </div>
+            <div class="min-w-0 flex-1">
+              <p id="ticket-qr-method" class="text-xs font-semibold uppercase tracking-wider text-blue-400">
+                Scan to Pay (GPAY)
+              </p>
+              <p id="ticket-qr-plan" class="mt-1 text-xs font-semibold text-white"></p>
+              <p class="mt-0.5 text-xs text-slate-300 leading-relaxed">
+                Scan QR with any UPI app and paste your UTR / Transaction ID below.
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <label for="ticket-note" class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-400">
+              UTR / Payment Note (Optional)
+            </label>
+            <textarea
+              id="ticket-note"
+              rows="3"
+              maxlength="800"
+              placeholder="Write your UTR number or payment question..."
+              class="w-full rounded-xl border border-slate-800 bg-slate-950 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:border-blue-500 focus:outline-none"
+            ></textarea>
+          </div>
+
+          <div id="ticket-form-error" class="hidden rounded-xl border border-red-500/30 bg-red-500/10 px-3.5 py-2.5 text-sm text-red-300"></div>
+
+          <button
+            type="submit"
+            class="flex w-full items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-500"
+          >
+            Create Ticket &amp; Open Chat
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Ticket Chat Modal -->
+    <div
+      id="chat-modal"
+      class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4 backdrop-blur-sm"
+      role="dialog"
+      aria-modal="true"
+    >
+      <div class="flex max-h-[88vh] w-full max-w-xl flex-col rounded-2xl border border-slate-800 bg-[#0d121f] shadow-2xl">
+        <div class="flex items-start justify-between gap-4 border-b border-slate-800 px-6 py-4">
+          <div>
+            <div class="flex items-center gap-2">
+              <span id="chat-ticket-id" class="font-mono-tabular text-xs font-bold text-blue-400"></span>
+              <span id="chat-ticket-status" class="rounded-md bg-slate-800 px-2 py-0.5 text-[11px] font-semibold uppercase text-slate-200"></span>
+            </div>
+            <h3 id="chat-ticket-title" class="mt-1 font-display text-lg font-bold text-white"></h3>
+            <p id="chat-ticket-meta" class="text-xs text-slate-400"></p>
+          </div>
+          <button
+            type="button"
+            id="chat-modal-close"
+            aria-label="Close chat"
+            class="rounded-lg p-2 text-slate-400 hover:bg-slate-800 hover:text-white"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div id="chat-messages" class="flex-1 space-y-3 overflow-y-auto p-6"></div>
+
+        <form id="chat-form" class="flex gap-2 border-t border-slate-800 p-4">
+          <input
+            id="chat-input"
+            type="text"
+            maxlength="1000"
+            placeholder="Type your message to SHOURYA..."
+            class="flex-1 rounded-xl border border-slate-800 bg-slate-950 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:border-blue-500 focus:outline-none"
+          />
+          <button
+            type="submit"
+            class="rounded-xl bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-500"
+          >
+            Send
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Background Music Player (I LOVE YOU FUNK - Super Slowed) -->
+    <div aria-hidden="true" class="pointer-events-none fixed bottom-0 right-0 h-px w-px overflow-hidden opacity-0">
+      <div id="yt-music-player"></div>
+    </div>
+    <aside
+      aria-label="Background Music Player"
+      class="fixed bottom-4 right-4 z-40 flex items-center gap-3 rounded-xl border border-slate-800 bg-[#0d121f]/95 px-3.5 py-2.5 shadow-xl backdrop-blur-md"
+    >
+      <div class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-blue-500/15 text-blue-400 text-sm">
+        ♫
+      </div>
+      <div class="min-w-0 pr-1">
+        <p class="truncate text-xs font-semibold text-white">I LOVE YOU FUNK</p>
+        <p id="music-subtitle" class="truncate text-[11px] text-slate-400">Super Slowed</p>
+      </div>
+      <div class="flex items-center gap-1.5">
+        <button
+          type="button"
+          id="music-play-btn"
+          aria-label="Play or pause music"
+          class="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-600 text-xs font-bold text-white hover:bg-blue-500"
+        >
+          ▶
+        </button>
+        <button
+          type="button"
+          id="music-mute-btn"
+          aria-label="Mute or unmute music"
+          class="flex h-8 w-8 items-center justify-center rounded-lg border border-slate-800 bg-slate-900 text-xs font-bold text-slate-300 hover:text-white"
+        >
+          🔊
+        </button>
+      </div>
+    </aside>
+
+    <script>
+      const DISCORD_INVITE_URL = 'https://discord.com/invite/WWqTnSqYhc';
+      const DISCORD_SHORT_URL = 'https://discord.gg/WWqTnSqYhc';
+      const PAYMENT_QR_URL =
+        'https://ais-pre-r23shmqbyimizbkvuopk5h-128295011862.asia-east1.run.app/assets/aistudio/WhatsApp_Image_2026-12-04_at_21.40.54_6849985a.jpeg';
+
+      const PRODUCTS = [
+        {
+          id: 'aimbot',
+          name: 'AIMBOT',
+          tagline: 'Precision targeting',
+          description: 'High-precision Aimbot subscription with flexible key durations.',
+          startingPrice: '₹79',
+          lifetimePrice: '₹599',
+          prices: [
+            { duration: '1 Day Key', price: '₹79' },
+            { duration: '7 Days Key', price: '₹199' },
+            { duration: '30 Days Key', price: '₹399' },
+            { duration: 'Lifetime', price: '₹599' },
+          ],
+          highlights: [
+            'Available Subscription Plans',
+            '1 Day to Lifetime Keys',
+            'GPAY · PHONEPAY · PAYTM',
+            'Instant Discord Support',
+          ],
+        },
+        {
+          id: 'silent-aim-exe',
+          name: 'SILENT AIM EXE',
+          tagline: 'Silent Aim EXE',
+          description: 'Smooth and reliable Silent Aim EXE plans from 1 Day up to Lifetime.',
+          startingPrice: '₹49',
+          lifetimePrice: '₹699',
+          prices: [
+            { duration: '1 Day', price: '₹49' },
+            { duration: '7 Days', price: '₹99' },
+            { duration: '15 Days', price: '₹149' },
+            { duration: '30 Days', price: '₹249' },
+            { duration: '60 Days', price: '₹399' },
+            { duration: '90 Days', price: '₹499' },
+            { duration: 'Lifetime', price: '₹699' },
+          ],
+          highlights: [
+            'Multiple Plan Durations (1D - Lifetime)',
+            'GPAY · PHONEPAY · PAYTM',
+            'Buy on Discord',
+            'Fast Key Delivery',
+          ],
+        },
+        {
+          id: 'basic-panel',
+          name: 'BASIC PANEL',
+          tagline: 'Fast service',
+          description: 'Fast service Basic Panel with affordable daily, monthly, and lifetime plans.',
+          startingPrice: '₹49',
+          lifetimePrice: '₹699',
+          prices: [
+            { duration: '1 Day', price: '₹49' },
+            { duration: '7 Days', price: '₹99' },
+            { duration: '15 Days', price: '₹149' },
+            { duration: '30 Days', price: '₹249' },
+            { duration: '60 Days', price: '₹399' },
+            { duration: '90 Days', price: '₹499' },
+            { duration: 'Lifetime', price: '₹699' },
+          ],
+          highlights: [
+            'Fast Service',
+            'Flexible 1D to 90D & Lifetime Plans',
+            'GPAY · PHONEPAY · PAYTM',
+            'Buy on Discord',
+          ],
+        },
+        {
+          id: 'uid-bypass',
+          name: 'UID BYPASS',
+          tagline: 'IND SERVER Safe',
+          description: '',
+          startingPrice: '₹75',
+          lifetimePrice: '₹2,300',
+          prices: [
+            { duration: '1 Day', price: '₹75' },
+            { duration: '10 Days', price: '₹750' },
+            { duration: '1 Month', price: '₹900' },
+            { duration: 'Lifetime', price: '₹2300' },
+          ],
+          highlights: [
+            '1 Day, 10 Days, 1 Month & Lifetime',
+            'GPAY · PHONEPAY · PAYTM',
+            'Buy on Discord',
+            'Reliable UID Bypass',
+          ],
+        },
+        {
+          id: 'fps-booster',
+          name: 'NG CHEATS • FPS BOOSTER',
+          tagline: 'Zero lag',
+          description: 'Zero lag, more FPS, and safe performance optimization tool.',
+          startingPrice: '₹49',
+          lifetimePrice: '₹699',
+          prices: [
+            { duration: '1 Day', price: '₹49' },
+            { duration: '7 Days', price: '₹149' },
+            { duration: '15 Days', price: '₹249' },
+            { duration: '30 Days', price: '₹399' },
+            { duration: 'Lifetime', price: '₹699' },
+          ],
+          highlights: [
+            'Zero Lag',
+            'More FPS',
+            'Safe Performance Optimization',
+            'GPAY · PHONEPAY · PAYTM',
+          ],
+        },
+        {
+          id: 'aim-kill-pvt',
+          name: 'NG CHEATS • AIM KILL PVT',
+          tagline: 'Private build',
+          description: 'Private build Aim Kill suite built for 70 to 80 matches safe.',
+          startingPrice: '₹99',
+          lifetimePrice: '₹1,299',
+          prices: [
+            { duration: '1 Day', price: '₹99' },
+            { duration: '3 Days', price: '₹199' },
+            { duration: '7 Days', price: '₹349' },
+            { duration: '15 Days', price: '₹549' },
+            { duration: '30 Days', price: '₹799' },
+            { duration: 'Lifetime', price: '₹1,299' },
+          ],
+          highlights: [
+            'Private Build',
+            '70 to 80 Matches Safe',
+            'GPAY · PHONEPAY · PAYTM',
+            'Buy on Discord',
+          ],
+        },
+        {
+          id: 'vault-panel',
+          name: 'VAULT PANEL',
+          tagline: 'Premium panel',
+          description: 'All-in-one Vault Panel with fast key delivery and flexible subscription plans.',
+          startingPrice: '₹99',
+          lifetimePrice: '₹999',
+          prices: [
+            { duration: '1 Day', price: '₹99' },
+            { duration: '7 Days', price: '₹249' },
+            { duration: '15 Days', price: '₹399' },
+            { duration: '30 Days', price: '₹599' },
+            { duration: 'Lifetime', price: '₹999' },
+          ],
+          highlights: [
+            'Vault Panel Access',
+            '1 Day to Lifetime Plans',
+            'GPAY · PHONEPAY · PAYTM',
+            'Buy on Discord',
+          ],
+        },
+        {
+          id: 'lib-bypass',
+          name: 'LIB BYPASS',
+          tagline: 'IND SERVER Safe',
+          description: '',
+          startingPrice: '₹79',
+          lifetimePrice: '₹1,499',
+          prices: [
+            { duration: '1 Day', price: '₹79' },
+            { duration: '7 Days', price: '₹299' },
+            { duration: '15 Days', price: '₹499' },
+            { duration: '30 Days', price: '₹799' },
+            { duration: 'Lifetime', price: '₹1,499' },
+          ],
+          highlights: [
+            'Dedicated Lib Bypass',
+            'Safe & Reliable Protection',
+            'GPAY · PHONEPAY · PAYTM',
+            'Buy on Discord',
+          ],
+        },
+      ];
+
+      const STORAGE_TICKETS = 'ng_cheats_standalone_tickets';
+      const STORAGE_WEBHOOK = 'ng_cheats_standalone_webhook';
+      const STORAGE_OWNER_PASS = 'ng_cheats_standalone_owner_pass';
+
+      let activeView = 'store';
+      let ownerAuthenticated = false;
+      let activeProductModal = null;
+      let activeProductDuration = '';
+      let ticketSelectedPlan = '';
+      let activeChatTicketId = null;
+      const cardSelectedDurations = {};
+
+      function readTickets() {
+        try {
+          const raw = localStorage.getItem(STORAGE_TICKETS);
+          return raw ? JSON.parse(raw) : [];
+        } catch {
+          return [];
+        }
+      }
+
+      function writeTickets(tickets) {
+        localStorage.setItem(STORAGE_TICKETS, JSON.stringify(tickets));
+      }
+
+      function getWebhookUrl() {
+        return localStorage.getItem(STORAGE_WEBHOOK) || '';
+      }
+
+      function isValidWebhook(url) {
+        try {
+          const u = new URL(url);
+          return (
+            u.protocol === 'https:' &&
+            (u.hostname === 'discord.com' || u.hostname === 'discordapp.com') &&
+            u.pathname.startsWith('/api/webhooks/')
+          );
+        } catch {
+          return false;
+        }
+      }
+
+      async function sendDiscordWebhook(title, content, fields) {
+        const webhook = getWebhookUrl();
+        if (!isValidWebhook(webhook)) return false;
+        try {
+          const res = await fetch(webhook, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              username: 'NG CHEATS Ticket Bot',
+              content,
+              embeds: [
+                {
+                  title,
+                  color: 3899638,
+                  fields,
+                  footer: { text: 'NG CHEATS Official Store • discord.gg/WWqTnSqYhc' },
+                  timestamp: new Date().toISOString(),
+                },
+              ],
+            }),
+          });
+          return res.ok;
+        } catch {
+          return false;
+        }
+      }
+
+      function el(tag, className, text) {
+        const node = document.createElement(tag);
+        if (className) node.className = className;
+        if (text !== undefined) node.textContent = text;
+        return node;
+      }
+
+      function renderProducts() {
+        const grid = document.getElementById('products-grid');
+        grid.replaceChildren();
+
+        PRODUCTS.forEach((product) => {
+          const chosenDuration =
+            cardSelectedDurations[product.id] || product.prices[0].duration;
+          const chosenTier =
+            product.prices.find((p) => p.duration === chosenDuration) || product.prices[0];
+
+          const card = el(
+            'article',
+            'flex flex-col rounded-2xl border border-slate-800/90 bg-[#0d121f] p-6 transition-transform duration-200 hover:-translate-y-0.5 hover:border-blue-500/50'
+          );
+
+          card.appendChild(el('p', 'text-xs font-medium uppercase tracking-wider text-slate-400', product.tagline));
+          card.appendChild(el('h3', 'mt-1 font-display text-lg font-bold text-white', product.name));
+
+          const descWrap = el('div', 'flex-1');
+          if (product.description) {
+            descWrap.appendChild(el('p', 'mt-2 text-sm text-slate-400 leading-relaxed', product.description));
+          }
+          card.appendChild(descWrap);
+
+          const footer = el('div', 'mt-5 border-t border-slate-800/80 pt-4');
+          const pricesRow = el('div', 'mb-3 flex items-center justify-between text-xs text-slate-400');
+          const startSpan = el('span', '', 'Starts at ');
+          startSpan.appendChild(el('strong', 'font-mono-tabular text-sm text-white', product.startingPrice));
+          const lifeSpan = el('span', '', 'Lifetime ');
+          lifeSpan.appendChild(el('strong', 'font-mono-tabular text-sm text-blue-400', product.lifetimePrice));
+          pricesRow.append(startSpan, lifeSpan);
+          footer.appendChild(pricesRow);
+
+          const selectLabel = el(
+            'label',
+            'mb-1.5 block text-[11px] font-semibold uppercase tracking-wider text-slate-400',
+            'Select Days / Plan'
+          );
+          selectLabel.htmlFor = 'select-' + product.id;
+          footer.appendChild(selectLabel);
+
+          const select = el(
+            'select',
+            'mb-3 w-full rounded-xl border border-slate-800 bg-slate-950 px-3 py-2 text-xs font-medium text-white focus:border-blue-500 focus:outline-none'
+          );
+          select.id = 'select-' + product.id;
+          product.prices.forEach((tier) => {
+            const opt = el('option', '', `${tier.duration} — ${tier.price}`);
+            opt.value = tier.duration;
+            if (tier.duration === chosenDuration) opt.selected = true;
+            select.appendChild(opt);
+          });
+
+          const btnRow = el('div', 'flex items-center gap-2');
+          const buyBtn = el(
+            'button',
+            'flex-1 rounded-xl bg-blue-600 px-3.5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-blue-500 whitespace-nowrap',
+            `Buy ${chosenTier.price}`
+          );
+          buyBtn.type = 'button';
+
+          select.addEventListener('change', () => {
+            cardSelectedDurations[product.id] = select.value;
+            const t = product.prices.find((p) => p.duration === select.value) || product.prices[0];
+            buyBtn.textContent = `Buy ${t.price}`;
+          });
+
+          buyBtn.addEventListener('click', () => {
+            const currentDur = cardSelectedDurations[product.id] || product.prices[0].duration;
+            const t = product.prices.find((p) => p.duration === currentDur) || product.prices[0];
+            openTicketModal(product.name, `${t.duration} (${t.price})`);
+          });
+
+          const viewBtn = el(
+            'button',
+            'rounded-xl border border-blue-500/30 bg-blue-500/10 px-3.5 py-2.5 text-xs font-semibold text-blue-300 transition-colors hover:bg-blue-600 hover:text-white whitespace-nowrap',
+            'View Plans & QR'
+          );
+          viewBtn.type = 'button';
+          viewBtn.addEventListener('click', () => {
+            const currentDur = cardSelectedDurations[product.id] || product.prices[0].duration;
+            openProductModal(product, currentDur);
+          });
+
+          btnRow.append(buyBtn, viewBtn);
+          footer.append(select, btnRow);
+          card.appendChild(footer);
+          grid.appendChild(card);
+        });
+      }
+
+      function renderMyTickets() {
+        const container = document.getElementById('my-tickets-container');
+        container.replaceChildren();
+        const tickets = readTickets();
+
+        if (tickets.length === 0) {
+          container.appendChild(
+            el(
+              'div',
+              'rounded-2xl border border-dashed border-slate-800 bg-[#0d121f]/60 p-10 text-center text-sm text-slate-400',
+              'You have no open tickets yet. Select a product above or click "New Ticket" to buy and chat with SHOURYA.'
+            )
+          );
+          return;
+        }
+
+        const grid = el('div', 'grid grid-cols-1 gap-4 md:grid-cols-2');
+        tickets.forEach((ticket) => {
+          const card = el('div', 'flex flex-col justify-between rounded-2xl border border-slate-800 bg-[#0d121f] p-5');
+          const top = el('div');
+          const metaRow = el('div', 'flex items-center justify-between text-xs text-slate-400');
+          metaRow.append(
+            el('span', 'font-mono-tabular font-semibold text-blue-400', ticket.id),
+            el('span', '', ticket.status.toUpperCase())
+          );
+          top.appendChild(metaRow);
+          top.appendChild(el('h3', 'mt-1 font-display text-base font-bold text-white', `${ticket.product} — ${ticket.plan}`));
+          top.appendChild(el('p', 'mt-1 text-xs text-slate-400', `User: ${ticket.user} · Payment: ${ticket.payment}`));
+
+          const lastMsg = ticket.messages[ticket.messages.length - 1];
+          if (lastMsg) {
+            top.appendChild(el('p', 'mt-3 truncate border-t border-slate-800/80 pt-3 text-xs text-slate-300', `${lastMsg.author}: ${lastMsg.text}`));
+          }
+
+          const actions = el('div', 'mt-4 flex items-center gap-2');
+          const chatBtn = el('button', 'flex-1 rounded-xl bg-blue-600 px-4 py-2 text-xs font-semibold text-white hover:bg-blue-500', 'Open Live Chat');
+          chatBtn.type = 'button';
+          chatBtn.addEventListener('click', () => openChatModal(ticket.id));
+
+          const delBtn = el('button', 'rounded-xl border border-red-500/30 bg-red-500/10 px-3 py-2 text-xs font-semibold text-red-300 hover:bg-red-500/20', 'Delete');
+          delBtn.type = 'button';
+          delBtn.addEventListener('click', () => {
+            writeTickets(readTickets().filter((t) => t.id !== ticket.id));
+            renderMyTickets();
+          });
+
+          actions.append(chatBtn, delBtn);
+          card.append(top, actions);
+          grid.appendChild(card);
+        });
+        container.appendChild(grid);
+      }
+
+      function openProductModal(product, duration) {
+        activeProductModal = product;
+        activeProductDuration =
+          duration && product.prices.some((p) => p.duration === duration)
+            ? duration
+            : product.prices[0].duration;
+
+        document.getElementById('pm-tagline').textContent = product.tagline;
+        document.getElementById('pm-title').textContent = product.name;
+        const desc = document.getElementById('pm-desc');
+        desc.textContent = product.description || '';
+        desc.style.display = product.description ? 'block' : 'none';
+
+        const hlWrap = document.getElementById('pm-highlights');
+        hlWrap.replaceChildren();
+        product.highlights.forEach((h) => {
+          const row = el('div', 'flex items-center gap-2 text-sm text-slate-200');
+          row.append(el('span', 'text-blue-400', '✓'), el('span', '', h));
+          hlWrap.appendChild(row);
+        });
+
+        renderProductModalPlans();
+        document.getElementById('product-modal').classList.remove('hidden');
+      }
+
+      function renderProductModalPlans() {
+        if (!activeProductModal) return;
+        const activeTier =
+          activeProductModal.prices.find((p) => p.duration === activeProductDuration) ||
+          activeProductModal.prices[0];
+
+        document.getElementById('pm-selected-label').textContent =
+          `Selected: ${activeTier.duration} · ${activeTier.price}`;
+        document.getElementById('pm-qr-heading').textContent =
+          `Scan & Pay ${activeTier.price} (${activeTier.duration})`;
+        document.getElementById('pm-qr-help').textContent =
+          `Scan this QR code with any UPI app to pay ${activeTier.price} for ${activeTier.duration}, then create a buy ticket to send your UTR and chat with SHOURYA.`;
+        document.getElementById('pm-buy-btn').textContent =
+          `Buy ${activeTier.duration} (${activeTier.price})`;
+
+        const plansGrid = document.getElementById('pm-plans');
+        plansGrid.replaceChildren();
+        activeProductModal.prices.forEach((tier) => {
+          const selected = tier.duration === activeTier.duration;
+          const btn = el(
+            'button',
+            `flex items-center justify-between rounded-lg border px-3.5 py-2.5 text-sm transition-colors ${
+              selected
+                ? 'border-blue-500 bg-blue-500/15 text-white ring-1 ring-blue-500/50'
+                : 'border-slate-800 bg-slate-950/70 text-slate-300 hover:border-slate-700 hover:text-white'
+            }`
+          );
+          btn.type = 'button';
+          btn.append(
+            el('span', '', (selected ? '✓ ' : '') + tier.duration),
+            el('span', 'font-mono-tabular font-semibold text-blue-400', tier.price)
+          );
+          btn.addEventListener('click', () => {
+            activeProductDuration = tier.duration;
+            renderProductModalPlans();
+          });
+          plansGrid.appendChild(btn);
+        });
+      }
+
+      function openTicketModal(productName, planLabel) {
+        document.getElementById('product-modal').classList.add('hidden');
+        document.getElementById('ticket-form-error').classList.add('hidden');
+
+        const prodSelect = document.getElementById('ticket-product');
+        prodSelect.replaceChildren();
+        PRODUCTS.forEach((item) => {
+          const opt = el('option', '', item.name);
+          opt.value = item.name;
+          prodSelect.appendChild(opt);
+        });
+        const supOpt = el('option', '', 'General Support');
+        supOpt.value = 'General Support';
+        prodSelect.appendChild(supOpt);
+
+        prodSelect.value = productName || PRODUCTS[0].name;
+        renderTicketPlanGrid(prodSelect.value, planLabel);
+        updateTicketQrVisibility();
+        document.getElementById('ticket-modal').classList.remove('hidden');
+      }
+
+      function renderTicketPlanGrid(productName, preferredPlan) {
+        const grid = document.getElementById('ticket-plan-grid');
+        grid.replaceChildren();
+        const found = PRODUCTS.find((p) => p.name === productName);
+        if (!found) {
+          ticketSelectedPlan = 'General Support (Free)';
+          document.getElementById('ticket-selected-plan-label').textContent = ticketSelectedPlan;
+          grid.appendChild(
+            el('div', 'col-span-2 rounded-xl border border-blue-500/40 bg-blue-500/10 px-3.5 py-2.5 text-sm text-white', ticketSelectedPlan)
+          );
+          updateTicketQrPlanLabel();
+          return;
+        }
+
+        const labels = found.prices.map((p) => `${p.duration} (${p.price})`);
+        ticketSelectedPlan = preferredPlan && labels.includes(preferredPlan) ? preferredPlan : labels[0];
+        document.getElementById('ticket-selected-plan-label').textContent = ticketSelectedPlan;
+
+        found.prices.forEach((tier) => {
+          const label = `${tier.duration} (${tier.price})`;
+          const selected = ticketSelectedPlan === label;
+          const btn = el(
+            'button',
+            `flex items-center justify-between rounded-xl border px-3 py-2 text-xs font-medium transition-colors ${
+              selected
+                ? 'border-blue-500 bg-blue-500/15 text-white ring-1 ring-blue-500/40'
+                : 'border-slate-800 bg-slate-950 text-slate-300 hover:border-slate-700 hover:text-white'
+            }`
+          );
+          btn.type = 'button';
+          btn.append(
+            el('span', 'truncate', (selected ? '✓ ' : '') + tier.duration),
+            el('span', 'font-mono-tabular font-semibold text-blue-400', tier.price)
+          );
+          btn.addEventListener('click', () => {
+            renderTicketPlanGrid(productName, label);
+          });
+          grid.appendChild(btn);
+        });
+        updateTicketQrPlanLabel();
+      }
+
+      function updateTicketQrPlanLabel() {
+        document.getElementById('ticket-qr-plan').textContent = `Plan: ${ticketSelectedPlan}`;
+      }
+
+      function updateTicketQrVisibility() {
+        const pay = document.getElementById('ticket-payment').value;
+        const box = document.getElementById('ticket-qr-box');
+        const show = pay === 'GPAY' || pay === 'PHONEPAY' || pay === 'PAYTM';
+        box.classList.toggle('hidden', !show);
+        document.getElementById('ticket-qr-method').textContent = `Scan to Pay (${pay})`;
+        updateTicketQrPlanLabel();
+      }
+
+      function openChatModal(ticketId) {
+        activeChatTicketId = ticketId;
+        renderChatModal();
+        document.getElementById('chat-modal').classList.remove('hidden');
+      }
+
+      function renderChatModal() {
+        const ticket = readTickets().find((t) => t.id === activeChatTicketId);
+        if (!ticket) return;
+        document.getElementById('chat-ticket-id').textContent = ticket.id;
+        document.getElementById('chat-ticket-status').textContent = ticket.status;
+        document.getElementById('chat-ticket-title').textContent = `${ticket.product} — ${ticket.plan}`;
+        document.getElementById('chat-ticket-meta').textContent = `Client: ${ticket.user} · Payment: ${ticket.payment}`;
+
+        const box = document.getElementById('chat-messages');
+        box.replaceChildren();
+        ticket.messages.forEach((msg) => {
+          const isOwner = msg.sender === 'owner';
+          const wrap = el('div', `flex flex-col ${isOwner ? 'items-start' : 'items-end'}`);
+          const bubble = el(
+            'div',
+            `max-w-[85%] rounded-2xl px-4 py-2.5 text-sm ${
+              isOwner ? 'bg-slate-800 text-slate-100' : 'bg-blue-600 text-white'
+            }`
+          );
+          bubble.appendChild(el('p', 'mb-1 text-[11px] font-semibold opacity-75', msg.author));
+          bubble.appendChild(el('p', 'whitespace-pre-wrap break-words', msg.text));
+          wrap.appendChild(bubble);
+          box.appendChild(wrap);
+        });
+        box.scrollTop = box.scrollHeight;
+      }
+
+      function switchView(view) {
+        activeView = view;
+        document.getElementById('store-view').classList.toggle('hidden', view === 'owner');
+        document.getElementById('owner-view').classList.toggle('hidden', view !== 'owner');
+        if (view === 'tickets') {
+          document.getElementById('my-tickets-section').scrollIntoView({ behavior: 'smooth' });
+        } else if (view === 'owner') {
+          renderOwnerView();
+        } else {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      }
+
+      function renderOwnerView() {
+        const root = document.getElementById('owner-view');
+        root.replaceChildren();
+        const savedPass = localStorage.getItem(STORAGE_OWNER_PASS);
+
+        if (!ownerAuthenticated) {
+          const box = el('div', 'mx-auto max-w-md rounded-2xl border border-slate-800 bg-[#0d121f] p-8');
+          box.appendChild(
+            el(
+              'h2',
+              'font-display text-2xl font-bold text-white',
+              savedPass ? 'Owner Login (SHOURYA)' : 'Set Owner Passcode (First Time)'
+            )
+          );
+          box.appendChild(
+            el(
+              'p',
+              'mt-1 text-sm text-slate-400',
+              savedPass
+                ? 'Enter your passcode to manage tickets and Discord Webhook.'
+                : 'Create your Owner passcode for this browser to manage tickets & Discord Webhook.'
+            )
+          );
+
+          const form = el('form', 'mt-6 space-y-4');
+          const input = el(
+            'input',
+            'w-full rounded-xl border border-slate-800 bg-slate-950 px-3.5 py-2.5 text-sm text-white focus:border-blue-500 focus:outline-none'
+          );
+          input.type = 'password';
+          input.required = true;
+          input.minLength = 4;
+          input.placeholder = savedPass ? 'Enter owner passcode...' : 'Create passcode (min 4 chars)...';
+
+          const errEl = el('p', 'hidden text-xs text-red-400');
+          const submitBtn = el(
+            'button',
+            'w-full rounded-xl bg-blue-600 py-2.5 text-sm font-semibold text-white hover:bg-blue-500',
+            savedPass ? 'Sign In' : 'Save Passcode & Open Dashboard'
+          );
+          submitBtn.type = 'submit';
+
+          form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const val = input.value.trim();
+            if (!savedPass) {
+              if (val.length < 4) {
+                errEl.textContent = 'Passcode must be at least 4 characters.';
+                errEl.classList.remove('hidden');
+                return;
+              }
+              localStorage.setItem(STORAGE_OWNER_PASS, val);
+              ownerAuthenticated = true;
+              renderOwnerView();
+              return;
+            }
+            if (val === savedPass) {
+              ownerAuthenticated = true;
+              renderOwnerView();
+            } else {
+              errEl.textContent = 'Wrong passcode.';
+              errEl.classList.remove('hidden');
+            }
+          });
+
+          form.append(input, errEl, submitBtn);
+          box.appendChild(form);
+          root.appendChild(box);
+          return;
+        }
+
+        const header = el('div', 'mb-6 flex flex-wrap items-center justify-between gap-3');
+        header.appendChild(el('h2', 'font-display text-2xl font-bold text-white', 'Owner Support Desk — SHOURYA'));
+        const logoutBtn = el('button', 'rounded-xl border border-slate-700 bg-slate-900 px-4 py-2 text-xs font-semibold text-slate-200 hover:text-white', 'Lock / Logout');
+        logoutBtn.type = 'button';
+        logoutBtn.addEventListener('click', () => {
+          ownerAuthenticated = false;
+          renderOwnerView();
+        });
+        header.appendChild(logoutBtn);
+        root.appendChild(header);
+
+        const settingsCard = el('div', 'mb-6 rounded-2xl border border-slate-800 bg-[#0d121f] p-5 space-y-3');
+        settingsCard.appendChild(el('h3', 'text-sm font-bold text-white', 'Discord Webhook Settings'));
+        const whInput = el(
+          'input',
+          'w-full rounded-xl border border-slate-800 bg-slate-950 px-3.5 py-2 text-sm text-white placeholder-slate-500 focus:border-blue-500 focus:outline-none'
+        );
+        whInput.type = 'url';
+        whInput.value = getWebhookUrl();
+        whInput.placeholder = 'https://discord.com/api/webhooks/...';
+
+        const whStatus = el('p', 'text-xs text-slate-400');
+        const whRow = el('div', 'flex flex-wrap gap-2');
+        const saveWh = el('button', 'rounded-xl bg-blue-600 px-4 py-2 text-xs font-semibold text-white hover:bg-blue-500', 'Save Webhook');
+        saveWh.type = 'button';
+        saveWh.addEventListener('click', () => {
+          const val = whInput.value.trim();
+          if (val && !isValidWebhook(val)) {
+            whStatus.textContent = 'Invalid Discord webhook URL.';
+            return;
+          }
+          localStorage.setItem(STORAGE_WEBHOOK, val);
+          whStatus.textContent = val ? 'Discord Webhook saved!' : 'Webhook cleared.';
+        });
+
+        const testWh = el('button', 'rounded-xl border border-slate-700 bg-slate-900 px-4 py-2 text-xs font-semibold text-slate-200 hover:text-white', 'Test Webhook');
+        testWh.type = 'button';
+        testWh.addEventListener('click', async () => {
+          const ok = await sendDiscordWebhook('NG CHEATS Webhook Test', 'Test notification from NG CHEATS Store', [
+            { name: 'Owner', value: 'SHOURYA', inline: true },
+          ]);
+          whStatus.textContent = ok ? 'Test message sent to Discord!' : 'Failed (check webhook URL / CORS).';
+        });
+
+        whRow.append(saveWh, testWh);
+        settingsCard.append(whInput, whRow, whStatus);
+        root.appendChild(settingsCard);
+
+        const ticketsList = el('div', 'space-y-4');
+        const tickets = readTickets();
+        if (tickets.length === 0) {
+          ticketsList.appendChild(el('p', 'text-sm text-slate-400', 'No tickets yet.'));
+        } else {
+          tickets.forEach((ticket) => {
+            const card = el('div', 'rounded-2xl border border-slate-800 bg-[#0d121f] p-5');
+            card.appendChild(el('p', 'text-xs font-mono-tabular text-blue-400', `${ticket.id} · ${ticket.status.toUpperCase()}`));
+            card.appendChild(el('h4', 'mt-1 font-bold text-white', `${ticket.product} — ${ticket.plan}`));
+            card.appendChild(el('p', 'text-xs text-slate-400', `Client: ${ticket.user} · Payment: ${ticket.payment}`));
+
+            const replyRow = el('form', 'mt-3 flex gap-2');
+            const replyInput = el('input', 'flex-1 rounded-xl border border-slate-800 bg-slate-950 px-3 py-2 text-xs text-white');
+            replyInput.placeholder = 'Reply as SHOURYA...';
+            const replyBtn = el('button', 'rounded-xl bg-blue-600 px-4 py-2 text-xs font-semibold text-white', 'Send Reply');
+            replyBtn.type = 'submit';
+            replyRow.addEventListener('submit', async (e) => {
+              e.preventDefault();
+              const text = replyInput.value.trim();
+              if (!text) return;
+              const all = readTickets();
+              const target = all.find((t) => t.id === ticket.id);
+              if (target) {
+                target.messages.push({ sender: 'owner', author: 'SHOURYA (Owner)', text });
+                writeTickets(all);
+                await sendDiscordWebhook(`Owner Reply • ${ticket.id}`, text, [
+                  { name: 'Client', value: ticket.user, inline: true },
+                ]);
+                renderOwnerView();
+              }
+            });
+            replyRow.append(replyInput, replyBtn);
+            card.appendChild(replyRow);
+            ticketsList.appendChild(card);
+          });
+        }
+        root.appendChild(ticketsList);
+      }
+
+      // Wire events
+      document.getElementById('nav-brand-btn').addEventListener('click', () => switchView('store'));
+      document.getElementById('nav-store-btn').addEventListener('click', () => switchView('store'));
+      document.getElementById('nav-tickets-btn').addEventListener('click', () => switchView('tickets'));
+      document.getElementById('nav-owner-btn').addEventListener('click', () => switchView('owner'));
+      document.getElementById('nav-open-ticket-btn').addEventListener('click', () => openTicketModal());
+      document.getElementById('hero-open-ticket-btn').addEventListener('click', () => openTicketModal());
+      document.getElementById('tickets-new-btn').addEventListener('click', () => openTicketModal());
+
+      document.getElementById('hero-copy-invite-btn').addEventListener('click', (e) => {
+        navigator.clipboard.writeText(DISCORD_SHORT_URL);
+        e.currentTarget.textContent = 'Invite Copied!';
+        setTimeout(() => {
+          e.target.textContent = 'Copy Invite (WWqTnSqYhc)';
+        }, 1800);
+      });
+
+      document.getElementById('product-modal-close').addEventListener('click', () => {
+        document.getElementById('product-modal').classList.add('hidden');
+      });
+      document.getElementById('pm-buy-btn').addEventListener('click', () => {
+        if (!activeProductModal) return;
+        const t =
+          activeProductModal.prices.find((p) => p.duration === activeProductDuration) ||
+          activeProductModal.prices[0];
+        openTicketModal(activeProductModal.name, `${t.duration} (${t.price})`);
+      });
+
+      document.getElementById('ticket-modal-close').addEventListener('click', () => {
+        document.getElementById('ticket-modal').classList.add('hidden');
+      });
+      document.getElementById('ticket-product').addEventListener('change', (e) => {
+        renderTicketPlanGrid(e.target.value);
+      });
+      document.getElementById('ticket-payment').addEventListener('change', updateTicketQrVisibility);
+
+      document.getElementById('ticket-form').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const user = document.getElementById('ticket-user').value.trim();
+        const product = document.getElementById('ticket-product').value;
+        const payment = document.getElementById('ticket-payment').value;
+        const note = document.getElementById('ticket-note').value.trim();
+        if (!user) return;
+
+        const id = 'TKT-' + Math.random().toString(36).slice(2, 8).toUpperCase();
+        const ticket = {
+          id,
+          user,
+          product,
+          plan: ticketSelectedPlan,
+          payment,
+          status: 'open',
+          messages: [
+            {
+              sender: 'client',
+              author: user,
+              text: note || `Hi SHOURYA, I want to buy ${product} — ${ticketSelectedPlan} via ${payment}.`,
+            },
+          ],
+        };
+
+        const tickets = readTickets();
+        tickets.unshift(ticket);
+        writeTickets(tickets);
+
+        await sendDiscordWebhook(`New Buy Ticket • ${id}`, ticket.messages[0].text, [
+          { name: 'Client', value: user, inline: true },
+          { name: 'Panel / Product', value: product, inline: true },
+          { name: 'Duration / Plan', value: ticketSelectedPlan, inline: true },
+          { name: 'Payment', value: payment, inline: true },
+        ]);
+
+        document.getElementById('ticket-user').value = '';
+        document.getElementById('ticket-note').value = '';
+        document.getElementById('ticket-modal').classList.add('hidden');
+        renderMyTickets();
+        openChatModal(id);
+      });
+
+      document.getElementById('chat-modal-close').addEventListener('click', () => {
+        document.getElementById('chat-modal').classList.add('hidden');
+      });
+      document.getElementById('chat-form').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const input = document.getElementById('chat-input');
+        const text = input.value.trim();
+        if (!text || !activeChatTicketId) return;
+        const tickets = readTickets();
+        const ticket = tickets.find((t) => t.id === activeChatTicketId);
+        if (!ticket) return;
+        ticket.messages.push({ sender: 'client', author: ticket.user, text });
+        writeTickets(tickets);
+        input.value = '';
+        renderChatModal();
+        renderMyTickets();
+        await sendDiscordWebhook(`Client Message • ${ticket.id}`, text, [
+          { name: 'Client', value: ticket.user, inline: true },
+          { name: 'Plan', value: ticket.plan, inline: true },
+        ]);
+      });
+
+      // Background Music Autoplay: I LOVE YOU FUNK (Super Slowed)
+      let ytPlayer = null;
+      let musicPlaying = false;
+      let musicMuted = false;
+      let musicUserPaused = false;
+      let usedFallback = false;
+
+      window.onYouTubeIframeAPIReady = function () {
+        ytPlayer = new YT.Player('yt-music-player', {
+          videoId: 'YDZGUEpmFIA',
+          playerVars: {
+            autoplay: 1,
+            controls: 0,
+            loop: 1,
+            playlist: 'YDZGUEpmFIA',
+            playsinline: 1,
+            rel: 0,
+          },
+          events: {
+            onReady: function (ev) {
+              ev.target.setVolume(70);
+              ev.target.unMute();
+              ev.target.playVideo();
+              setTimeout(() => {
+                if (!musicPlaying && !musicUserPaused) {
+                  ev.target.mute();
+                  ev.target.playVideo();
+                  musicMuted = true;
+                  document.getElementById('music-subtitle').textContent = 'Tap anywhere for sound';
+                  document.getElementById('music-mute-btn').textContent = '🔇';
+                }
+              }, 650);
+            },
+            onStateChange: function (ev) {
+              if (ev.data === YT.PlayerState.PLAYING) {
+                musicPlaying = true;
+                musicMuted = ev.target.isMuted();
+                document.getElementById('music-play-btn').textContent = '⏸';
+                document.getElementById('music-mute-btn').textContent = musicMuted ? '🔇' : '🔊';
+                if (!musicMuted) {
+                  document.getElementById('music-subtitle').textContent = 'Super Slowed';
+                }
+              } else if (ev.data === YT.PlayerState.PAUSED) {
+                musicPlaying = false;
+                document.getElementById('music-play-btn').textContent = '▶';
+              } else if (ev.data === YT.PlayerState.ENDED && !musicUserPaused) {
+                ev.target.playVideo();
+              }
+            },
+            onError: function (ev) {
+              if (!usedFallback) {
+                usedFallback = true;
+                ev.target.loadVideoById({ videoId: 'bVju341Iv4g', startSeconds: 0 });
+                ev.target.unMute();
+                ev.target.playVideo();
+              }
+            },
+          },
+        });
+      };
+
+      const ytTag = document.createElement('script');
+      ytTag.src = 'https://www.youtube.com/iframe_api';
+      document.head.appendChild(ytTag);
+
+      function unlockMusic() {
+        if (!ytPlayer || musicUserPaused) return;
+        ytPlayer.unMute();
+        ytPlayer.setVolume(70);
+        ytPlayer.playVideo();
+        musicMuted = false;
+        document.getElementById('music-subtitle').textContent = 'Super Slowed';
+        document.getElementById('music-mute-btn').textContent = '🔊';
+      }
+      ['pointerdown', 'touchstart', 'click', 'keydown'].forEach((evt) =>
+        window.addEventListener(evt, unlockMusic, { once: true, capture: true })
+      );
+
+      document.getElementById('music-play-btn').addEventListener('click', () => {
+        if (!ytPlayer) return;
+        if (musicPlaying) {
+          musicUserPaused = true;
+          ytPlayer.pauseVideo();
+        } else {
+          musicUserPaused = false;
+          ytPlayer.unMute();
+          ytPlayer.playVideo();
+        }
+      });
+      document.getElementById('music-mute-btn').addEventListener('click', () => {
+        if (!ytPlayer) return;
+        if (musicMuted) {
+          ytPlayer.unMute();
+          musicMuted = false;
+          document.getElementById('music-mute-btn').textContent = '🔊';
+          document.getElementById('music-subtitle').textContent = 'Super Slowed';
+        } else {
+          ytPlayer.mute();
+          musicMuted = true;
+          document.getElementById('music-mute-btn').textContent = '🔇';
+        }
+      });
+
+      renderProducts();
+      renderMyTickets();
+    </script>
+  </body>
+</html>
